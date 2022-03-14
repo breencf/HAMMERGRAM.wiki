@@ -5,9 +5,7 @@
 ## Features
 
 ### Posts
-Table:
-(id (PK):int, image:string, location:decimal(nullable), caption:VC255(nullable), createdAt:timestamp)
- MVP
+MVP
 * Users can create/post photos of their hammers to Hammergram.
 * Users can delete pposts
 * Posts will be viewable on their profile page in a grid format, and they are shared to the feeds of other users who follow the poster.
@@ -19,8 +17,6 @@ Stretch
 * Multiple photo posts with swipethrough
 
 ### Likes
-Table:
-(id (PK):int, userId:int, postId:int(nullable), commentId:int(nullable)) 
 MVP
 * Users can like posts. The number of likes a post has is rendered with the post itself.
 * Users can like comments. The number of likes a comment has is rendered underneath the comment.
@@ -29,8 +25,7 @@ Stretch
 * Double tap/click to like/unlike
 
 ### Comments
-Table:
-(id (PK):int, userId:int, postId:int(nullable), caption:VC255, commentId:int(nullable)*) * is for stretch
+
 MVP
 * Users can comment on posts. Comments render underneath the post.
 * Users can delete their comments.
@@ -39,15 +34,14 @@ Stretch
 * Users can comment on/reply to other comments, and it is rendered to reflect it is a response
 
 ### Follows
-Table:
-(id (PK):int, user1Id:int, user2Id:int (both fkeys and u1 != u2))
+
 MVP
 * Users can follow other users
 * Users can view who other users follow, and counts are rendered on profile
 * Users can view who other users are followed by, and counts are rendered on profile
 
 ### Stretch Features (roughly in order of priority)
-* Desktop Mediaquery
+* Desktop MediaQuery
 * Search and Hashtags
 * AWS upload
 * DMs with Websocket
