@@ -46,14 +46,14 @@ MVP
 * Users can view who other users follow, and counts are rendered on profile
 * Users can view who other users are followed by, and counts are rendered on profile
 
-Stretch Features (roughly in order of priority)
--Desktop Mediaquery
--Search and Hashtags
--AWS upload
--DMs with Websocket
--Infinite Scroll
--Live camera upload from Mobile phone
--Stories
+### Stretch Features (roughly in order of priority)
+* Desktop Mediaquery
+* Search and Hashtags
+* AWS upload
+* DMs with Websocket
+* Infinite Scroll
+* Live camera upload from Mobile phone
+* Stories
 
 
 
