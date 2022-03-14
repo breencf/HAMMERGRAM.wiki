@@ -10,7 +10,9 @@ MVP
 * Users can delete pposts
 * Posts will be viewable on their profile page in a grid format, and they are shared to the feeds of other users who follow the poster.
 * Users can add a caption and location to their post that is editable, but the photo itself is not editable once posted.
+
 Stretch
+
 * Location is tied to Google Places API
 * Global/Popular feed similar to Instagram's explore page
 * Indexable/searchable hashtages
@@ -21,7 +23,9 @@ MVP
 * Users can like posts. The number of likes a post has is rendered with the post itself.
 * Users can like comments. The number of likes a comment has is rendered underneath the comment.
 * Users can rescind their likes (unlike).
+
 Stretch
+
 * Double tap/click to like/unlike
 
 ### Comments
@@ -30,7 +34,9 @@ MVP
 * Users can comment on posts. Comments render underneath the post.
 * Users can delete their comments.
 * Users cannot edit their comments
+
 Stretch
+
 * Users can comment on/reply to other comments, and it is rendered to reflect it is a response
 
 ### Follows
